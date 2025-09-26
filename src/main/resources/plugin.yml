@@ -1,0 +1,23 @@
+name: FireProject
+version: '1.0-SNAPSHOT'
+main: br.fireww.fireProject.FireProject
+api-version: '1.21'
+commands:
+  curar:
+    usage: /<command>
+    description: cura o jogador
+  saciar:
+    usage: /<command>
+    description: sacia o jogador
+  lanterna:
+    usage: /<command>
+    description: dá night vision infinito para o jogador
+  voar:
+    usage: /<command>
+    description: faz o player voar
+  voltar:
+      usage: /<command>
+      description: faz o player voltar para o último loca de morte
+  gm:
+    usage: /<command>
+    description: alias de gamemode
